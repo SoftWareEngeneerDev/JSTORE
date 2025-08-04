@@ -1,1 +1,2 @@
 Mon premier site e-commerce avec Angular
+creation de A à Z d'un site ecommerce.
